@@ -1,6 +1,6 @@
 <?php
 
-require_once("../clases/persona.php");
+require_once("clases/persona.php");
 
 // Crear los 3 objetos
 $persona1 = new Persona("Miguel", 20, "Masculino", "123456789", "3001111111");
